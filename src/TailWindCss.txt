@@ -1,0 +1,9 @@
+React app bnaege.
+usme tc ko install karege.
+Process of installing tc...
+1.firstly open tc.
+2.get started pr click karege.
+3.installation pr aaege or framwork pr click krege vite project  select krege.
+4.second command se start krna h copy krk terminal me one by one paste krna h.
+5.config bhi krege :-tailwind.config
+6.three lines copy krege tc ki or react ki dono css file me import  krege.
